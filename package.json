@@ -63,7 +63,7 @@
 		"@mah/builders": "file:tools/builders",
 		"@stylistic/eslint-plugin": "6.1.0",
 		"@types/jest": "30.0.0",
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"angular-eslint": "22.8.0",
 		"baseline-browser-mapping": "2.11.43",
 		"eslint": "10.16.0",
