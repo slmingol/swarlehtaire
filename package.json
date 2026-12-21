@@ -65,7 +65,7 @@
 		"@types/jest": "30.0.0",
 		"@types/node": "26.6.12",
 		"angular-eslint": "22.8.0",
-		"baseline-browser-mapping": "2.11.45",
+		"baseline-browser-mapping": "2.11.46",
 		"eslint": "10.17.0",
 		"eslint-plugin-jest": "29.18.2",
 		"eslint-plugin-rxjs-x": "1.0.8",
